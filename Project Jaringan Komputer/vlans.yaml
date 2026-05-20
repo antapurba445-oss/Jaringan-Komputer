@@ -1,0 +1,25 @@
+switches:
+  - hostname: 192.168.1.10
+    device_type: cisco_ios
+    username: admin
+    password: cisco123
+    secret: cisco123
+    name: SW-CORE
+
+vlans:
+  - id: 10
+    name: HR
+    ports_access:
+      - Fa0/1
+      - Fa0/2
+
+  - id: 20
+    name: IT
+    ports_access:
+      - Fa0/3
+      - Fa0/4
+
+  - id: 99
+    name: MANAGEMENT
+    ports_trunk:
+      - Fa0/24
